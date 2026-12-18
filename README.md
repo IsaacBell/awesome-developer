@@ -308,6 +308,7 @@
 - [Testing Library](https://testing-library.com) - DOM testing utilities that encourage good practices.
 - [axe-core](https://www.deque.com/axe/) - Accessibility engine for automated testing.
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse) - Automated tool for improving web page quality.
+- [SpokesX Video Thumbnail & Poster Contrast Checker](https://www.spokesx.com/tools/video-thumbnail-poster-contrast-checker) - Free, zero-upload browser validator for WCAG 2.1/2.2 AA/AAA thumbnail contrast, Porter-Duff scrim alpha, and zero-CLS HTML5 video poster LCP markup.
 - [Sentry](https://sentry.io) - Error tracking and performance monitoring.
 - [Datadog](https://www.datadoghq.com) - Monitoring and analytics platform.
 - [Grafana](https://grafana.com) - Open-source analytics and monitoring solution.
