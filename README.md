@@ -293,6 +293,7 @@
 - [Railway](https://railway.app) - Infrastructure platform for deploying code.
 - [Fly.io](https://fly.io) - Platform for running apps close to users.
 - [DigitalOcean](https://www.digitalocean.com) - Cloud infrastructure for developers.
+- [NoctHost](https://nocthost.com/docs/api) - Cloud VPS platform with a REST API and a Terraform provider for provisioning servers.
 
 ## Testing & QA
 
