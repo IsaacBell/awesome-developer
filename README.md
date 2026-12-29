@@ -275,6 +275,7 @@
 - [Jenkins](https://www.jenkins.io) - Open-source automation server for CI/CD.
 - [CircleCI](https://circleci.com) - Cloud-based CI/CD platform.
 - [GitLab CI](https://docs.gitlab.com/ee/ci/) - Continuous integration and delivery built into GitLab.
+- [Zipline](https://zipline.fast) - Hosted Linux runners for GitHub Actions jobs.
 - [ArgoCD](https://argo-cd.readthedocs.io) - Declarative GitOps continuous delivery tool for Kubernetes.
 - [Helm](https://helm.sh) - Package manager for Kubernetes.
 - [Kustomize](https://kustomize.io) - Kubernetes native configuration management.
